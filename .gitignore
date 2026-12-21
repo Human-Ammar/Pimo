@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Secrets and API keys (never commit these)
+.env
+
+# Pimo safety rules: never commit these
+datasets/
+samples/
+quarantine/
