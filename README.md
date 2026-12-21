@@ -1,11 +1,36 @@
 # Pimo
 
-An AI-powered antivirus, built step by step as a learning and engineering project.
+**AI-Powered Cross-Platform Antivirus**
 
-## Status
+Pimo is an experimental cybersecurity project focused on developing an AI-powered endpoint protection system for Windows and Linux.
 
-Early development (Phase 1: development environment). Nothing is implemented yet.
+## Vision
 
-## Safety
+To build an intelligent security solution capable of detecting known and previously unseen malware through multiple detection techniques.
 
-Pimo is developed with strict rules: malware samples are never run on the main computer, and never committed to this repository.
+## Core Objectives
+
+- Static malware analysis.
+- Machine learning-based malware detection.
+- Behavioral monitoring.
+- Threat risk assessment.
+- Secure file quarantine.
+- Cross-platform support for Windows and Linux.
+
+## Technology Stack
+
+- Python
+- Machine Learning
+- Rust (planned)
+- SQLite
+- Git and GitHub
+
+## Development Status
+
+Early planning and research stage.
+
+## Project Philosophy
+
+Pimo is being developed with a focus on security, explainability, modular architecture, and responsible testing.
+
+**Important:** Pimo is an experimental project and is not currently intended to replace production antivirus software.
